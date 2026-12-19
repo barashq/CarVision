@@ -1,0 +1,44 @@
+{
+  "model": "efficientnet_b0",
+  "name": "efficientnet_b0",
+  "epochs": 50,
+  "batch_size": 32,
+  "workers": 2,
+  "lr": 0.001,
+  "weight_decay": 0.001,
+  "patience": 12,
+  "seed": 42,
+  "val_fraction": 0.2,
+  "dropout": 0.4,
+  "size": 224,
+  "flip": 0.5,
+  "rotation": 8,
+  "jitter": 0.2,
+  "freeze_epochs": 5,
+  "erasing": 0.15,
+  "backbone_lr": 5e-05,
+  "classifier_lr": 0.0003,
+  "label_smoothing": 0.1,
+  "amp": true,
+  "preprocess": {
+    "size": 224,
+    "resize": 256,
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "device": "NVIDIA GeForce RTX 4090",
+  "parameters": 4020358,
+  "optimizer": "AdamW",
+  "amp_active": true,
+  "scheduler": "CosineAnnealingLR",
+  "split_source": "runs/main/split.csv",
+  "weights": "EfficientNet_B0_Weights.DEFAULT"
+}
